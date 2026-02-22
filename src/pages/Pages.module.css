@@ -1,0 +1,19 @@
+.page {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 28px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  text-align: center;
+  background: #fafafa;
+}
+
+.title {
+  margin-bottom: 10px;
+  font-size: 38px;
+}
+
+.text {
+  font-size: 18px;
+  line-height: 1.6;
+}
